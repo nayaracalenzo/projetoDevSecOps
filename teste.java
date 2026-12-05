@@ -18,7 +18,10 @@
 public class BuggyExample {
 
     public static int divide(int a, int b) {
-        b = 0;
+        if (b == 0) {
+            return a / b;
+        }
+
         return a / b;
     }
 
